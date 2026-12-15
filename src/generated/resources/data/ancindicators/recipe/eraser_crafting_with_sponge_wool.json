@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "minecraft:sponge"
+    },
+    {
+      "item": "minecraft:white_wool"
+    },
+    {
+      "item": "ancindicators:blank_indicator_block"
+    }
+  ],
+  "result": {
+    "count": 4,
+    "id": "ancindicators:eraser"
+  }
+}

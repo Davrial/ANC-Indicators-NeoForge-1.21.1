@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "1": {
+      "tag": "minecraft:coals"
+    },
+    "2": {
+      "tag": "ancindicators:indicator_crafting_materials"
+    },
+    "3": {
+      "tag": "ancindicators:base_indicator_crafting_blocks"
+    }
+  },
+  "pattern": [
+    "212",
+    "131",
+    "212"
+  ],
+  "result": {
+    "count": 5,
+    "id": "ancindicators:blank_indicator_block"
+  }
+}

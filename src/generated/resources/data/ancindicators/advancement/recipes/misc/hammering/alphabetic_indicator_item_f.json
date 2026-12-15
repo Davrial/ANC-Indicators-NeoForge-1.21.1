@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_indicator_hammer_variants": {
+      "conditions": {
+        "items": [
+          {
+            "items": "#ancindicators:indicator_hammer_variants"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "ancindicators:hammering/alphabetic_indicator_item_f"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_indicator_hammer_variants"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "ancindicators:hammering/alphabetic_indicator_item_f"
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "ancindicators:time/time_cycle_m2d"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_time_indicator_block_midnight": {
+      "conditions": {
+        "items": [
+          {
+            "items": "ancindicators:time_indicator_block_midnight"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_time_indicator_block_midnight"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "ancindicators:time/time_cycle_m2d"
+    ]
+  }
+}

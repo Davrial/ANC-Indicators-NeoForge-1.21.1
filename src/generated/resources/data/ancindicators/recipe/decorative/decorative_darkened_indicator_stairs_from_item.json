@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "key": {
+    "1": {
+      "item": "ancindicators:darkened_blank_indicator_item"
+    }
+  },
+  "pattern": [
+    "  1",
+    " 11",
+    "111"
+  ],
+  "result": {
+    "count": 1,
+    "id": "ancindicators:darkened_indicator_stairs"
+  }
+}

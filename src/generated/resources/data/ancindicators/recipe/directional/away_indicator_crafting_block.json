@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "1": {
+      "item": "minecraft:compass"
+    },
+    "2": {
+      "item": "ancindicators:blank_indicator_block"
+    }
+  },
+  "pattern": [
+    "1",
+    " ",
+    "2"
+  ],
+  "result": {
+    "count": 4,
+    "id": "ancindicators:directional_indicator_block_away"
+  }
+}

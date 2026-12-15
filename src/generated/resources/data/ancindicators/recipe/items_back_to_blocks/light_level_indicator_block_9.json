@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "ancindicators:light_level_indicator_item_9"
+    },
+    {
+      "item": "ancindicators:light_level_indicator_item_9"
+    },
+    {
+      "item": "ancindicators:light_level_indicator_item_9"
+    },
+    {
+      "item": "ancindicators:light_level_indicator_item_9"
+    },
+    {
+      "item": "ancindicators:light_level_indicator_item_9"
+    },
+    {
+      "item": "ancindicators:light_level_indicator_item_9"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "ancindicators:light_level_indicator_block_9"
+  }
+}

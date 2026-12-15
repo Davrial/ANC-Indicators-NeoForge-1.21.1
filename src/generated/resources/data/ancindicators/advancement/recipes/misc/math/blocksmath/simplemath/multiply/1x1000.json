@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_numeric_indicator_block_1": {
+      "conditions": {
+        "items": [
+          {
+            "items": "ancindicators:numeric_indicator_block_1"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "ancindicators:math/blocksmath/simplemath/multiply/1x1000"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_numeric_indicator_block_1"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "ancindicators:math/blocksmath/simplemath/multiply/1x1000"
+    ]
+  }
+}

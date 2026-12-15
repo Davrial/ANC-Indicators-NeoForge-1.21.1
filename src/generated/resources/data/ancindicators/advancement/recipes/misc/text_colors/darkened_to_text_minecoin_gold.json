@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_text_color_indicator_template_block_darkened": {
+      "conditions": {
+        "items": [
+          {
+            "items": "ancindicators:text_color_indicator_template_block_darkened"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "ancindicators:text_colors/darkened_to_text_minecoin_gold"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_text_color_indicator_template_block_darkened"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "ancindicators:text_colors/darkened_to_text_minecoin_gold"
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_directional_indicator_block_items": {
+      "conditions": {
+        "items": [
+          {
+            "items": "#ancindicators:directional_indicator_block_items"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "ancindicators:directional/opposite_decor_crafting"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_directional_indicator_block_items"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "ancindicators:directional/opposite_decor_crafting"
+    ]
+  }
+}

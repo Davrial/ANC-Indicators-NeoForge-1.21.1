@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_erasable_to_plain_glowstone_block_items": {
+      "conditions": {
+        "items": [
+          {
+            "items": "#ancindicators:erasable_to_plain_glowstone_block_items"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "ancindicators:blanks/lightlevel_block_from_smelting_taglist_2"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_erasable_to_plain_glowstone_block_items"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "ancindicators:blanks/lightlevel_block_from_smelting_taglist_2"
+    ]
+  }
+}

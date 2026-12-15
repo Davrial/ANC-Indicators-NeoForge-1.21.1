@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_bottle_of_paint_base": {
+      "conditions": {
+        "items": [
+          {
+            "items": "ancindicators:bottle_of_paint_base"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "ancindicators:paints/bottle_paint_strong_cyan"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_bottle_of_paint_base"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "ancindicators:paints/bottle_paint_strong_cyan"
+    ]
+  }
+}

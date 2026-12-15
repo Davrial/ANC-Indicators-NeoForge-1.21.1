@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "key": {
+    "1": {
+      "item": "ancindicators:darkened_blank_indicator_block"
+    }
+  },
+  "pattern": [
+    "111",
+    "111"
+  ],
+  "result": {
+    "count": 3,
+    "id": "ancindicators:darkened_indicator_trapdoor"
+  }
+}

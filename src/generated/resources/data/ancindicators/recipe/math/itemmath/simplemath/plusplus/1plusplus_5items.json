@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "ancindicators:numeric_indicator_item_1"
+    },
+    {
+      "item": "ancindicators:numeric_indicator_item_1"
+    },
+    {
+      "item": "ancindicators:numeric_indicator_item_1"
+    },
+    {
+      "item": "ancindicators:numeric_indicator_item_1"
+    },
+    {
+      "item": "ancindicators:numeric_indicator_item_1"
+    }
+  ],
+  "result": {
+    "count": 5,
+    "id": "ancindicators:numeric_indicator_item_5"
+  }
+}

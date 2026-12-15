@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "ancindicators:block/alphabetic_indicator_block_y",
+      "y": 270
+    },
+    "facing=north": {
+      "model": "ancindicators:block/alphabetic_indicator_block_y",
+      "y": 180
+    },
+    "facing=south": {
+      "model": "ancindicators:block/alphabetic_indicator_block_y"
+    },
+    "facing=west": {
+      "model": "ancindicators:block/alphabetic_indicator_block_y",
+      "y": 90
+    }
+  }
+}

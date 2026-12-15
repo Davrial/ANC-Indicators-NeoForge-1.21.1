@@ -1,0 +1,15 @@
+{
+  "values": [
+    "ancindicators:eraser",
+    "ancindicators:magic_eraser",
+    "ancindicators:palette",
+    "ancindicators:palette_text",
+    "ancindicators:palette_blocks",
+    "ancindicators:vial_of_cleaning_solution_white",
+    "ancindicators:vial_of_darkening_solution_black",
+    "ancindicators:vial_of_paint_strong_red",
+    "#ancindicators:erasers",
+    "#ancindicators:all_color_palettes",
+    "#ancindicators:all_paints"
+  ]
+}

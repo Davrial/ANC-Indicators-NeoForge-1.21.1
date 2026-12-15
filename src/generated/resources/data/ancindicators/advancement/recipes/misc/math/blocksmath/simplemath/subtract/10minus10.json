@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_numeric_indicator_block_10": {
+      "conditions": {
+        "items": [
+          {
+            "items": "ancindicators:numeric_indicator_block_10"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "ancindicators:math/blocksmath/simplemath/subtract/10minus10"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_numeric_indicator_block_10"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "ancindicators:math/blocksmath/simplemath/subtract/10minus10"
+    ]
+  }
+}

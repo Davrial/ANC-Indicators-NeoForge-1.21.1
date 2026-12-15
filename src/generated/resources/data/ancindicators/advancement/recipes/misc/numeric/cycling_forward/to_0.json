@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_numeric_indicator_template_block": {
+      "conditions": {
+        "items": [
+          {
+            "items": "ancindicators:numeric_indicator_template_block"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "ancindicators:numeric/cycling_forward/to_0"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_numeric_indicator_template_block"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "ancindicators:numeric/cycling_forward/to_0"
+    ]
+  }
+}

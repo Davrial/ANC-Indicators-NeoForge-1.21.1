@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/stairs",
+  "textures": {
+    "bottom": "ancindicators:block/darkened_blank_indicator",
+    "side": "ancindicators:block/darkened_blank_indicator",
+    "top": "ancindicators:block/darkened_blank_indicator"
+  }
+}

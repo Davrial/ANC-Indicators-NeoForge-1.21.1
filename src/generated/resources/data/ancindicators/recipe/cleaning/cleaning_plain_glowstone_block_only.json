@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "ancindicators:erasers"
+    },
+    {
+      "tag": "ancindicators:erasable_to_plain_glowstone_block_items"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "minecraft:glowstone"
+  }
+}

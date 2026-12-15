@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "down": "ancindicators:block/directional_indicator_right",
+    "east": "ancindicators:block/directional_indicator_indicated_face",
+    "north": "ancindicators:block/directional_indicator_left",
+    "particle": "ancindicators:block/directional_indicator_right",
+    "south": "ancindicators:block/directional_indicator_right",
+    "up": "ancindicators:block/directional_indicator_right",
+    "west": "ancindicators:block/directional_indicator_opposite_face"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_redstone_indicator_item_5": {
+      "conditions": {
+        "items": [
+          {
+            "items": "ancindicators:redstone_indicator_item_5"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "ancindicators:items_back_to_blocks/redstone_indicator_block_5"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_redstone_indicator_item_5"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "ancindicators:items_back_to_blocks/redstone_indicator_block_5"
+    ]
+  }
+}

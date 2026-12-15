@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "1": {
+      "tag": "ancindicators:directional_indicator_block_items"
+    }
+  },
+  "pattern": [
+    "1 1"
+  ],
+  "result": {
+    "count": 2,
+    "id": "ancindicators:opposite_direction_decorative_block"
+  }
+}

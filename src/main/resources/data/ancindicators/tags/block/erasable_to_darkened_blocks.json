@@ -1,0 +1,23 @@
+{
+  "values": [
+    "ancindicators:text_color_indicator_template_block_darkened",
+    "ancindicators:text_color_indicator_block_black",
+    "ancindicators:text_color_indicator_block_dark_blue",
+    "ancindicators:text_color_indicator_block_dark_green",
+    "ancindicators:text_color_indicator_block_dark_aqua",
+    "ancindicators:text_color_indicator_block_dark_red",
+    "ancindicators:text_color_indicator_block_dark_purple",
+    "ancindicators:text_color_indicator_block_gold",
+    "ancindicators:text_color_indicator_block_gray",
+    "ancindicators:text_color_indicator_block_dark_gray",
+    "ancindicators:text_color_indicator_block_blue",
+    "ancindicators:text_color_indicator_block_green",
+    "ancindicators:text_color_indicator_block_aqua",
+    "ancindicators:text_color_indicator_block_red",
+    "ancindicators:text_color_indicator_block_light_purple",
+    "ancindicators:text_color_indicator_block_yellow",
+    "ancindicators:text_color_indicator_block_white",
+    "ancindicators:text_color_indicator_block_minecoin_gold",
+    "ancindicators:redstone_indicator_block_lever_off_darkened"
+  ]
+}

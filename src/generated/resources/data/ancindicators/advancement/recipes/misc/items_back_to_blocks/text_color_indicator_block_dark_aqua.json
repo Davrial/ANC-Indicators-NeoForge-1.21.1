@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_text_color_indicator_item_dark_aqua": {
+      "conditions": {
+        "items": [
+          {
+            "items": "ancindicators:text_color_indicator_item_dark_aqua"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "ancindicators:items_back_to_blocks/text_color_indicator_block_dark_aqua"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_text_color_indicator_item_dark_aqua"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "ancindicators:items_back_to_blocks/text_color_indicator_block_dark_aqua"
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "1": {
+      "item": "ancindicators:numeric_indicator_template_block"
+    },
+    "2": [
+      {
+        "item": "ancindicators:numeric_indicator_block_multiply"
+      },
+      {
+        "item": "ancindicators:numeric_indicator_block_subtract"
+      }
+    ]
+  },
+  "pattern": [
+    " 2 ",
+    "111",
+    " 2 "
+  ],
+  "result": {
+    "count": 5,
+    "id": "ancindicators:numeric_indicator_block_divide"
+  }
+}

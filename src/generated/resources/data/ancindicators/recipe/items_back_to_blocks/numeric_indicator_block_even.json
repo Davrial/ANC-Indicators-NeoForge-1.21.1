@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "ancindicators:numeric_indicator_item_even"
+    },
+    {
+      "item": "ancindicators:numeric_indicator_item_even"
+    },
+    {
+      "item": "ancindicators:numeric_indicator_item_even"
+    },
+    {
+      "item": "ancindicators:numeric_indicator_item_even"
+    },
+    {
+      "item": "ancindicators:numeric_indicator_item_even"
+    },
+    {
+      "item": "ancindicators:numeric_indicator_item_even"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "ancindicators:numeric_indicator_block_even"
+  }
+}

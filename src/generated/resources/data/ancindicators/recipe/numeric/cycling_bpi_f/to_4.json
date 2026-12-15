@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "ancindicators:numeric_indicator_block_3"
+    },
+    {
+      "tag": "ancindicators:recipe_cycling_forward_items"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "ancindicators:numeric_indicator_block_4"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "ancindicators:directional_indicator_item_towards"
+    },
+    {
+      "item": "ancindicators:directional_indicator_item_towards"
+    },
+    {
+      "item": "ancindicators:directional_indicator_item_towards"
+    },
+    {
+      "item": "ancindicators:directional_indicator_item_towards"
+    },
+    {
+      "item": "ancindicators:directional_indicator_item_towards"
+    },
+    {
+      "item": "ancindicators:directional_indicator_item_towards"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "ancindicators:indicated_direction_decorative_block"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "key": {
+    "1": {
+      "item": "ancindicators:darkened_blank_indicator_block"
+    }
+  },
+  "pattern": [
+    "111"
+  ],
+  "result": {
+    "count": 6,
+    "id": "ancindicators:darkened_indicator_slab"
+  }
+}

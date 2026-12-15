@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "ancindicators:blank_redstone_indicator_item"
+    },
+    {
+      "item": "ancindicators:blank_redstone_indicator_item"
+    },
+    {
+      "item": "ancindicators:blank_redstone_indicator_item"
+    },
+    {
+      "item": "ancindicators:blank_redstone_indicator_item"
+    },
+    {
+      "item": "ancindicators:blank_redstone_indicator_item"
+    },
+    {
+      "item": "ancindicators:blank_redstone_indicator_item"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "ancindicators:blank_redstone_indicator_block"
+  }
+}

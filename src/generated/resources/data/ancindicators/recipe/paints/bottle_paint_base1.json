@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "1": {
+      "item": "minecraft:white_dye"
+    },
+    "2": {
+      "item": "minecraft:glowstone_dust"
+    },
+    "3": {
+      "item": "minecraft:black_dye"
+    },
+    "4": {
+      "item": "minecraft:glass"
+    },
+    "5": {
+      "item": "minecraft:water_bucket"
+    }
+  },
+  "pattern": [
+    "123",
+    "454",
+    "341"
+  ],
+  "result": {
+    "count": 3,
+    "id": "ancindicators:bottle_of_paint_base"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "ancindicators:block/light_level_indicator_block_9",
+      "y": 270
+    },
+    "facing=north": {
+      "model": "ancindicators:block/light_level_indicator_block_9",
+      "y": 180
+    },
+    "facing=south": {
+      "model": "ancindicators:block/light_level_indicator_block_9"
+    },
+    "facing=west": {
+      "model": "ancindicators:block/light_level_indicator_block_9",
+      "y": 90
+    }
+  }
+}

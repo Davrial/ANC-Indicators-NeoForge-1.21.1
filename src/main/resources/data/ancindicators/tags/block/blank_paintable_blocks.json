@@ -1,0 +1,11 @@
+{
+  "values": [
+    "ancindicators:blank_indicator_block",
+    "ancindicators:darkened_blank_indicator_block",
+    "ancindicators:alphabetic_indicator_template_block",
+    "ancindicators:block_color_indicator_template_block",
+    "ancindicators:text_color_indicator_template_block",
+    "ancindicators:text_color_indicator_template_block_darkened",
+    "minecraft:terracotta"
+  ]
+}

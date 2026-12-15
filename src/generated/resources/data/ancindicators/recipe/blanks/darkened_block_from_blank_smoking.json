@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:smoking",
+  "category": "food",
+  "cookingtime": 50,
+  "experience": 0.0,
+  "ingredient": {
+    "item": "ancindicators:blank_indicator_block"
+  },
+  "result": {
+    "count": 1,
+    "id": "ancindicators:darkened_blank_indicator_block"
+  }
+}

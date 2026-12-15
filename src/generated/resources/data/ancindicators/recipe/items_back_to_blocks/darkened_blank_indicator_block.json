@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "ancindicators:darkened_blank_indicator_item"
+    },
+    {
+      "item": "ancindicators:darkened_blank_indicator_item"
+    },
+    {
+      "item": "ancindicators:darkened_blank_indicator_item"
+    },
+    {
+      "item": "ancindicators:darkened_blank_indicator_item"
+    },
+    {
+      "item": "ancindicators:darkened_blank_indicator_item"
+    },
+    {
+      "item": "ancindicators:darkened_blank_indicator_item"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "ancindicators:darkened_blank_indicator_block"
+  }
+}

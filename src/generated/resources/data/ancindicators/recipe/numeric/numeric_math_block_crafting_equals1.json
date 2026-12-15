@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "1": {
+      "item": "ancindicators:numeric_indicator_template_block"
+    }
+  },
+  "pattern": [
+    "11",
+    "  ",
+    "11"
+  ],
+  "result": {
+    "count": 4,
+    "id": "ancindicators:numeric_indicator_block_equals"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "ancindicators:time_indicator_item_dawn"
+    },
+    {
+      "item": "ancindicators:time_indicator_item_dawn"
+    },
+    {
+      "item": "ancindicators:time_indicator_item_dawn"
+    },
+    {
+      "item": "ancindicators:time_indicator_item_dawn"
+    },
+    {
+      "item": "ancindicators:time_indicator_item_dawn"
+    },
+    {
+      "item": "ancindicators:time_indicator_item_dawn"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "ancindicators:time_indicator_block_dawn"
+  }
+}

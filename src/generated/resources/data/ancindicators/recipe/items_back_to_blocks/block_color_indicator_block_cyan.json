@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "ancindicators:block_color_indicator_item_cyan"
+    },
+    {
+      "item": "ancindicators:block_color_indicator_item_cyan"
+    },
+    {
+      "item": "ancindicators:block_color_indicator_item_cyan"
+    },
+    {
+      "item": "ancindicators:block_color_indicator_item_cyan"
+    },
+    {
+      "item": "ancindicators:block_color_indicator_item_cyan"
+    },
+    {
+      "item": "ancindicators:block_color_indicator_item_cyan"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "ancindicators:block_color_indicator_block_cyan"
+  }
+}

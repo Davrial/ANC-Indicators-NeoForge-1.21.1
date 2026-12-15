@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:smelting",
+  "category": "blocks",
+  "cookingtime": 100,
+  "experience": 0.0,
+  "ingredient": {
+    "tag": "ancindicators:erasable_to_light_level_block_items"
+  },
+  "result": {
+    "count": 1,
+    "id": "ancindicators:blank_light_level_indicator_block"
+  }
+}

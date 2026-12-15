@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "minecraft:water_bucket"
+    },
+    {
+      "item": "minecraft:white_wool"
+    },
+    {
+      "item": "minecraft:sand"
+    },
+    {
+      "item": "ancindicators:blank_indicator_block"
+    }
+  ],
+  "result": {
+    "count": 4,
+    "id": "ancindicators:eraser"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "values": [
+    "#ancindicators:all_indicator_blocks",
+    "ancindicators:indicator_slab",
+    "ancindicators:indicator_stairs",
+    "ancindicators:indicator_door",
+    "ancindicators:indicator_pressure_plate",
+    "ancindicators:indicator_trapdoor",
+    "ancindicators:darkened_indicator_slab",
+    "ancindicators:darkened_indicator_stairs",
+    "ancindicators:darkened_indicator_door",
+    "ancindicators:darkened_indicator_pressure_plate",
+    "ancindicators:darkened_indicator_trapdoor"
+  ]
+}

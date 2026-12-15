@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_palette_text": {
+      "conditions": {
+        "items": [
+          {
+            "items": "ancindicators:palette_text"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "ancindicators:palette_text_to_regular"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_palette_text"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "ancindicators:palette_text_to_regular"
+    ]
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "ancindicators:block/time_indicator_block_dawn",
+      "y": 270
+    },
+    "facing=north": {
+      "model": "ancindicators:block/time_indicator_block_dawn",
+      "y": 180
+    },
+    "facing=south": {
+      "model": "ancindicators:block/time_indicator_block_dawn"
+    },
+    "facing=west": {
+      "model": "ancindicators:block/time_indicator_block_dawn",
+      "y": 90
+    }
+  }
+}

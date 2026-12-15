@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    [
+      {
+        "item": "ancindicators:block_color_indicator_template_block"
+      },
+      {
+        "item": "ancindicators:blank_indicator_block"
+      }
+    ],
+    {
+      "item": "minecraft:magenta_dye"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "ancindicators:block_color_indicator_block_magenta"
+  }
+}

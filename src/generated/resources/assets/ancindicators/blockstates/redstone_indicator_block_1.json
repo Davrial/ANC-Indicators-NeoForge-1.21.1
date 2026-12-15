@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "ancindicators:block/redstone_indicator_block_1",
+      "y": 270
+    },
+    "facing=north": {
+      "model": "ancindicators:block/redstone_indicator_block_1",
+      "y": 180
+    },
+    "facing=south": {
+      "model": "ancindicators:block/redstone_indicator_block_1"
+    },
+    "facing=west": {
+      "model": "ancindicators:block/redstone_indicator_block_1",
+      "y": 90
+    }
+  }
+}

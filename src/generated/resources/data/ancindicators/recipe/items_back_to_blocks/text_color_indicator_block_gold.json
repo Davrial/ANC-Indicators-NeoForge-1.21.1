@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "ancindicators:text_color_indicator_item_gold"
+    },
+    {
+      "item": "ancindicators:text_color_indicator_item_gold"
+    },
+    {
+      "item": "ancindicators:text_color_indicator_item_gold"
+    },
+    {
+      "item": "ancindicators:text_color_indicator_item_gold"
+    },
+    {
+      "item": "ancindicators:text_color_indicator_item_gold"
+    },
+    {
+      "item": "ancindicators:text_color_indicator_item_gold"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "ancindicators:text_color_indicator_block_gold"
+  }
+}

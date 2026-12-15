@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "ancindicators:indicator_hammer_variants"
+    },
+    {
+      "item": "ancindicators:blank_light_level_indicator_block"
+    }
+  ],
+  "result": {
+    "count": 6,
+    "id": "ancindicators:blank_light_level_indicator_item"
+  }
+}

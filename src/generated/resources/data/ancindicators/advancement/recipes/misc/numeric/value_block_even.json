@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_even_numeric_indicator_block_items": {
+      "conditions": {
+        "items": [
+          {
+            "items": "#ancindicators:even_numeric_indicator_block_items"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "ancindicators:numeric/value_block_even"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_even_numeric_indicator_block_items"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "ancindicators:numeric/value_block_even"
+    ]
+  }
+}

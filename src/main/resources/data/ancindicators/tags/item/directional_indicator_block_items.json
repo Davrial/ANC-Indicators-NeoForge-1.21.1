@@ -1,0 +1,16 @@
+{
+  "values": [
+    "ancindicators:directional_indicator_block_up",
+    "ancindicators:directional_indicator_block_down",
+    "ancindicators:directional_indicator_block_left",
+    "ancindicators:directional_indicator_block_right",
+    "ancindicators:directional_indicator_block_clockwise",
+    "ancindicators:directional_indicator_block_ccw",
+    "ancindicators:directional_indicator_block_in",
+    "ancindicators:directional_indicator_block_out",
+    "ancindicators:directional_indicator_block_away",
+    "ancindicators:directional_indicator_block_towards",
+    "ancindicators:indicated_direction_decorative_block",
+    "ancindicators:opposite_direction_decorative_block"
+  ]
+}
